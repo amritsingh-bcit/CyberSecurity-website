@@ -1,0 +1,122 @@
+:root {
+  --dashboard-overlay-z-index: 2;
+  --main-color: #212c42;
+  --avatar-border: #545454;
+  --moto-bg-color: #000f2b;
+  --hacker-green: #88cc14;
+  --cool-red: #a20606;
+  --logged-out-bg: #111b29;
+  --navbar-main-height: 85px;
+  --darkblue: #1c2331;
+  --darkblue-bg-color: #1c2538;
+  --optional-btn-color: #e9e9e9;
+}  
+.about h2 {
+  text-align: center;
+}
+
+.about {
+  width: 70%;
+  text-align: justify;
+  padding: 50px 0;
+  margin: 0 auto;
+}
+.testimonial-container h2 {
+  text-align: left;
+  font-style: italic;
+  padding-bottom: 25px;
+  width: 70%;
+  margin: 0 auto;
+}
+.testimonial-container {
+  width: 100%;
+  margin-bottom: 2rem;
+}
+.testimonial-section {
+  width: 70%;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 2fr));
+  align-items: stretch;
+  gap: 1rem;
+  padding: 50px;
+  background-color: var(--darkblue-bg-color);
+  border-radius: 1rem;
+}
+
+.testimonial {
+  background: var(--optional-btn-color);
+  font-size: small;
+  text-align: justify;
+  border-radius: 1rem;
+  padding: 1rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonial:hover {
+  transform: translateY(-5px);
+}
+.testimonial blockquote {
+  font-style: italic;
+  color: #374151;
+}
+.testimonial p {
+  font-weight: bold;
+  color: #1f2937;
+}
+.testimonial cite {
+  font-size: medium;
+  color: #6b7280;
+}
+
+.trusted-by {
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.trusted-by .companies {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  align-items: center;
+}
+
+.trusted-by .companies img {
+  max-width: 120px;
+  height: auto;
+  transition: transform 0.3s ease;
+}
+
+.trusted-by .companies img:hover {
+  transform: scale(1.1);
+}
+
+
+/* Media Queries */
+
+@media (max-width: 800px) {
+
+  .about{
+    width: 90%;
+  }
+  .testimonial-section {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    font-size: x-small;
+  }
+  .testimonial {
+    font-size: small;
+  }
+
+  .companies {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+  .companies img {
+    max-width: 100px;
+    height: auto;
+  }
+}
